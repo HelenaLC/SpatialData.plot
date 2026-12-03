@@ -270,7 +270,7 @@ plotSpatialData(x) +
 
 ## Session info
 
-    ## R Under development (unstable) (2026-11-28 r91005)
+    ## R Under development (unstable) (2026-12-02 r91021)
     ## Platform: x86_64-pc-linux-gnu
     ## Running under: Ubuntu 26.04.1 LTS
     ## 
@@ -291,8 +291,8 @@ plotSpatialData(x) +
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ## [1] SpatialData.plot_1.1.0 spatialdataR_1.1.0     ggnewscale_0.5.2      
-    ## [4] patchwork_1.3.2        ggplot2_4.0.4          BiocStyle_2.43.0      
+    ## [1] SpatialData.plot_1.1.0 spatialdataR_1.0.0     ggnewscale_0.5.2      
+    ## [4] patchwork_1.3.2        ggplot2_4.0.5          BiocStyle_2.43.0      
     ## 
     ## loaded via a namespace (and not attached):
     ##  [1] tidyselect_1.2.1            grumpy_0.2.0               
@@ -301,7 +301,7 @@ plotSpatialData(x) +
     ##  [7] S7_1.0.0                    fastmap_1.2.0              
     ##  [9] SingleCellExperiment_1.37.0 duckdb_2.0.1               
     ## [11] digest_0.6.39               lifecycle_1.0.5            
-    ## [13] sf_1.1-3                    paws.storage_0.11.0        
+    ## [13] sf_1.1-4                    paws.storage_0.11.0        
     ## [15] magrittr_2.0.5              compiler_4.7.0             
     ## [17] rlang_1.3.0                 sass_0.5.0                 
     ## [19] tools_4.7.0                 yaml_2.3.12                
@@ -311,35 +311,35 @@ plotSpatialData(x) +
     ## [27] DelayedArray_0.41.0         RColorBrewer_1.1-3         
     ## [29] abind_1.4-8                 KernSmooth_2.23-27         
     ## [31] withr_3.0.3                 purrr_1.2.2                
-    ## [33] BiocGenerics_0.61.0         desc_1.4.3                 
+    ## [33] BiocGenerics_0.61.1         desc_1.4.3                 
     ## [35] R.oo_1.27.1                 grid_4.7.0                 
     ## [37] stats4_4.7.0                e1071_1.7-17               
     ## [39] scales_1.4.0                SummarizedExperiment_1.45.0
     ## [41] cli_3.6.6                   rmarkdown_2.32             
     ## [43] crayon_1.5.3                ragg_1.5.2                 
     ## [45] generics_0.1.4              otel_0.3.0                 
-    ## [47] DBI_1.3.0                   cachem_1.1.0               
+    ## [47] DBI_1.4.0                   cachem_1.1.0               
     ## [49] proxy_0.4-29                BiocManager_1.30.27        
     ## [51] XVector_0.55.0              matrixStats_1.5.0          
     ## [53] vctrs_0.7.3                 Matrix_1.7-6               
     ## [55] jsonlite_2.0.0              bookdown_0.48              
-    ## [57] IRanges_2.49.0              S4Vectors_0.53.0           
-    ## [59] RBGL_1.91.0                 systemfonts_1.3.4          
+    ## [57] IRanges_2.49.0              S4Vectors_0.53.1           
+    ## [59] RBGL_1.91.0                 systemfonts_1.3.5          
     ## [61] jquerylib_0.1.4             units_1.0-1                
     ## [63] glue_1.8.1                  pkgdown_2.2.1              
     ## [65] ZarrArray_1.3.1             gtable_0.3.6               
-    ## [67] Rarr_2.3.6                  GenomicRanges_1.67.0       
+    ## [67] Rarr_2.2.1                  GenomicRanges_1.67.0       
     ## [69] tibble_3.3.1                pillar_1.11.1              
     ## [71] htmltools_0.5.9             Seqinfo_1.5.0              
     ## [73] graph_1.93.0                dbplyr_2.6.0               
     ## [75] R6_2.6.1                    httr2_1.3.0                
     ## [77] wk_0.9.5                    textshaping_1.1.0          
     ## [79] evaluate_1.0.5              lattice_0.23-1             
-    ## [81] Biobase_2.75.0              R.methodsS3_1.8.2          
+    ## [81] Biobase_2.75.1              R.methodsS3_1.8.2          
     ## [83] png_0.1-9                   duckspatial_1.4.0          
     ## [85] paws.common_0.9.0           bslib_0.12.0               
     ## [87] class_7.3-24                uuid_1.2-2                 
     ## [89] Rcpp_1.1.2                  SparseArray_1.15.0         
-    ## [91] anndataR_1.5.0              xfun_0.62                  
+    ## [91] anndataR_1.5.0              xfun_0.63                  
     ## [93] fs_2.1.0                    MatrixGenerics_1.27.0      
     ## [95] pkgconfig_2.0.3
