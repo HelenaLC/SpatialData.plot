@@ -9,7 +9,7 @@ test_that("invalid scalebar()", {
 
     # missing 'unit'
     xtmp <- x
-    image(xtmp)@meta@.Data[[1]][[1]]$coordinateTransformations[[1]]$output$axes[[3]]$unit <- NULL
+    image(xtmp)@meta$ome$multiscales[[1]]$coordinateTransformations[[1]]$output$axes[[3]]$unit <- NULL
     p_no_scalebar <- plotSpatialData(xtmp) + plotImage() + scalebar(len=3)
     expect_length(p_no_scalebar@layers, 2L)
     
