@@ -46,13 +46,13 @@ specs](https://ngff.openmicroscopy.org/latest/#image-layout). Each
 `SpatialData` object is composed of five layers: images, labels, shapes,
 points, and tables. Each layer may contain an arbitrary number of
 elements. Images and labels are represented as `ZarrArray`s
-(*[Rarr](https://bioconductor.org/packages/3.24/Rarr)*). Points and
+(*[Rarr](https://bioconductor.org/packages/3.25/Rarr)*). Points and
 shapes are represented as
 *[arrow](https://CRAN.R-project.org/package=arrow)* objects linked to an
 on-disk *.parquet* file. As such, all data are represented out of
 memory. Element annotation as well as cross-layer summarizations (e.g.,
 count matrices) are represented as
-*[SingleCellExperiment](https://bioconductor.org/packages/3.24/SingleCellExperiment)*
+*[SingleCellExperiment](https://bioconductor.org/packages/3.25/SingleCellExperiment)*
 as tables.
 
 **We here demonstrate package functionality using a trivial example
@@ -270,7 +270,7 @@ plotSpatialData(x) +
 
 ## Session info
 
-    ## R Under development (unstable) (2026-12-02 r91021)
+    ## R Under development (unstable) (2026-12-08 r91044)
     ## Platform: x86_64-pc-linux-gnu
     ## Running under: Ubuntu 26.04.1 LTS
     ## 
@@ -291,15 +291,15 @@ plotSpatialData(x) +
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ## [1] SpatialData.plot_1.1.0 spatialdataR_1.0.0     ggnewscale_0.5.2      
+    ## [1] SpatialData.plot_1.1.0 spatialdataR_1.1.0     ggnewscale_0.5.2      
     ## [4] patchwork_1.3.2        ggplot2_4.0.5          BiocStyle_2.43.0      
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] tidyselect_1.2.1            grumpy_0.2.0               
+    ##  [1] tidyselect_1.2.1            grumpy_1.0.0               
     ##  [3] blob_1.3.0                  dplyr_1.2.1                
     ##  [5] farver_2.1.2                R.utils_2.13.0             
-    ##  [7] S7_1.0.0                    fastmap_1.2.0              
-    ##  [9] SingleCellExperiment_1.37.0 duckdb_2.0.1               
+    ##  [7] S7_1.0.1                    fastmap_1.2.0              
+    ##  [9] SingleCellExperiment_1.37.1 duckdb_2.0.1               
     ## [11] digest_0.6.39               lifecycle_1.0.5            
     ## [13] sf_1.1-4                    paws.storage_0.11.0        
     ## [15] magrittr_2.0.5              compiler_4.7.0             
@@ -316,7 +316,7 @@ plotSpatialData(x) +
     ## [37] stats4_4.7.0                e1071_1.7-17               
     ## [39] scales_1.4.0                SummarizedExperiment_1.45.0
     ## [41] cli_3.6.6                   rmarkdown_2.32             
-    ## [43] crayon_1.5.3                ragg_1.5.2                 
+    ## [43] crayon_1.5.3                ragg_1.6.0                 
     ## [45] generics_0.1.4              otel_0.3.0                 
     ## [47] DBI_1.4.0                   cachem_1.1.0               
     ## [49] proxy_0.4-29                BiocManager_1.30.27        
@@ -328,7 +328,7 @@ plotSpatialData(x) +
     ## [61] jquerylib_0.1.4             units_1.0-1                
     ## [63] glue_1.8.1                  pkgdown_2.2.1              
     ## [65] ZarrArray_1.3.1             gtable_0.3.6               
-    ## [67] Rarr_2.2.1                  GenomicRanges_1.67.0       
+    ## [67] Rarr_2.3.13                 GenomicRanges_1.67.0       
     ## [69] tibble_3.3.1                pillar_1.11.1              
     ## [71] htmltools_0.5.9             Seqinfo_1.5.0              
     ## [73] graph_1.93.0                dbplyr_2.6.0               
