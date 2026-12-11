@@ -270,7 +270,7 @@ plotSpatialData(x) +
 
 ## Session info
 
-    ## R Under development (unstable) (2026-12-08 r91044)
+    ## R Under development (unstable) (2026-12-09 r91045)
     ## Platform: x86_64-pc-linux-gnu
     ## Running under: Ubuntu 26.04.1 LTS
     ## 
@@ -306,7 +306,7 @@ plotSpatialData(x) +
     ## [17] rlang_1.3.0                 sass_0.5.0                 
     ## [19] tools_4.7.0                 yaml_2.3.12                
     ## [21] knitr_1.52                  labeling_0.4.3             
-    ## [23] S4Arrays_1.15.0             classInt_0.4-11            
+    ## [23] S4Arrays_1.15.1             classInt_0.4-11            
     ## [25] curl_8.2.0                  reticulate_1.47.0          
     ## [27] DelayedArray_0.41.0         RColorBrewer_1.1-3         
     ## [29] abind_1.4-8                 KernSmooth_2.23-27         
@@ -321,10 +321,10 @@ plotSpatialData(x) +
     ## [47] DBI_1.4.0                   cachem_1.1.0               
     ## [49] proxy_0.4-29                BiocManager_1.30.27        
     ## [51] XVector_0.55.0              matrixStats_1.5.0          
-    ## [53] vctrs_0.7.3                 Matrix_1.7-6               
+    ## [53] vctrs_0.7.4                 Matrix_1.7-7               
     ## [55] jsonlite_2.0.0              bookdown_0.48              
     ## [57] IRanges_2.49.0              S4Vectors_0.53.1           
-    ## [59] RBGL_1.91.0                 systemfonts_1.3.5          
+    ## [59] RBGL_1.91.0                 systemfonts_1.3.6          
     ## [61] jquerylib_0.1.4             units_1.0-1                
     ## [63] glue_1.8.1                  pkgdown_2.2.1              
     ## [65] ZarrArray_1.3.1             gtable_0.3.6               
